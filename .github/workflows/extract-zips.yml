@@ -1,0 +1,41 @@
+name: Extract uploaded ZIPs
+
+on:
+  push:
+    paths:
+      - '**.zip'
+      - '!unzipped/**'
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Extract changed ZIP archives
+        run: python scripts/extract_zips.py "$GITHUB_EVENT_PATH"
+
+      - name: Commit extracted files
+        run: |
+          if [ -d unzipped ]; then
+            git add -- unzipped/
+          fi
+          if git diff --cached --quiet; then
+            echo "No extracted files to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Extract uploaded ZIP archives"
+          git push
