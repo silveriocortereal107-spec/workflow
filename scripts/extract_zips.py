@@ -63,7 +63,10 @@ def extract_archive(archive_path: Path) -> None:
     if not source.is_relative_to(REPO) or not source.is_file():
         raise ValueError(f"ZIP path is not a regular file inside the repository: {archive_path}")
 
-    relative_output = Path("unzipped") / archive_path.with_suffix("")
+    archive_stem = archive_path.with_suffix("")
+    if not archive_stem.parts or archive_stem == Path("."):
+        raise ValueError(f"ZIP filename does not provide a safe output directory: {archive_path}")
+    relative_output = Path("unzipped") / archive_stem
     target = REPO / relative_output
     OUTPUT_ROOT.mkdir(exist_ok=True)
     if OUTPUT_ROOT.is_symlink():
