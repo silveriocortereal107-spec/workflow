@@ -1,0 +1,18 @@
+{
+  "source": "https://mangalivre.to/",
+  "generated_at": "2026-12-13T18:24:53.744141+00:00",
+  "crawler": {
+    "pages_visited": 0,
+    "manga_count": 0,
+    "chapter_count": 0,
+    "chapters_processed": 0,
+    "chapters_with_images": 0,
+    "errors_count": 0,
+    "robots_txt_found": true,
+    "limited_by_max_pages": false
+  },
+  "manga_count": 0,
+  "mangas": [],
+  "errors": [],
+  "notice": "Índice das páginas públicas acessíveis e descobertas. Não é possível garantir cobertura absoluta: robots.txt, paginação dinâmica, falhas, autenticação ou bloqueios do servidor podem limitar os resultados."
+}
