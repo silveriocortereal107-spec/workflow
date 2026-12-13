@@ -1,0 +1,2998 @@
+{
+  "id": 582,
+  "slug": "fantasista",
+  "title": "Fantasista",
+  "url": "https://mangalivre.to/manga/fantasista/",
+  "alt_titles": [
+    "ファンタジスタ / 球场幻想曲"
+  ],
+  "poster": "https://mangalivre.to/wp-content/uploads/2025/07/Fantasista.webp",
+  "poster_thumb": "https://mangalivre.to/wp-content/uploads/2025/07/Fantasista-193x278.webp",
+  "banner": "https://mangalivre.to/wp-content/themes/madara/images/bg-search-dark.jpg",
+  "authors": [
+    "Kusaba Michiteru"
+  ],
+  "artists": [
+    "Kusaba Michiteru"
+  ],
+  "genres": [
+    {
+      "name": "Comédia",
+      "slug": "comedia"
+    },
+    {
+      "name": "Drama",
+      "slug": "drama"
+    },
+    {
+      "name": "Escolar",
+      "slug": "escolar"
+    },
+    {
+      "name": "Esportes",
+      "slug": "esportes"
+    },
+    {
+      "name": "Mangá",
+      "slug": "manga"
+    },
+    {
+      "name": "Shounen",
+      "slug": "shounen"
+    }
+  ],
+  "type": "Mangá",
+  "status": "Em Andamento",
+  "release_year": 1999,
+  "rating": 0.0,
+  "ranking_text": "N/A, it has 1.1K monthly view",
+  "adult": false,
+  "description": "O jovem Teppei Sakamoto vive em uma área rural e descobre sua vocação para o futebol após ser incentivado por sua irmã, que é técnica do time da escola. Com talento bruto, determinação e muita humildade, Teppei começa uma jornada para se tornar um “Fantasista” — o camisa 10 criativo, cerebral e decisivo. Ao longo da obra, acompanhamos sua evolução dentro e fora de campo, enfrentando rivais de alto nível e amadurecendo como atleta e ser humano.\n\nLeitura recomendada:",
+  "chapters": [
+    {
+      "number": 1.0,
+      "title": "Capitulo 1",
+      "slug": "capitulo-1",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-1/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/019.webp"
+        },
+        {
+          "page": 20,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/020.webp"
+        },
+        {
+          "page": 21,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/021.webp"
+        },
+        {
+          "page": 22,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/022.webp"
+        },
+        {
+          "page": 23,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/023.webp"
+        },
+        {
+          "page": 24,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/024.webp"
+        },
+        {
+          "page": 25,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/025.webp"
+        },
+        {
+          "page": 26,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/026.webp"
+        },
+        {
+          "page": 27,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/027.webp"
+        },
+        {
+          "page": 28,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/028.webp"
+        },
+        {
+          "page": 29,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/029.webp"
+        },
+        {
+          "page": 30,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/030.webp"
+        },
+        {
+          "page": 31,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/031.webp"
+        },
+        {
+          "page": 32,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/032.webp"
+        },
+        {
+          "page": 33,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/033.webp"
+        },
+        {
+          "page": 34,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/034.webp"
+        },
+        {
+          "page": 35,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/035.webp"
+        },
+        {
+          "page": 36,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/036.webp"
+        },
+        {
+          "page": 37,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/037.webp"
+        },
+        {
+          "page": 38,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/038.webp"
+        },
+        {
+          "page": 39,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/039.webp"
+        },
+        {
+          "page": 40,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/040.webp"
+        },
+        {
+          "page": 41,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/041.webp"
+        },
+        {
+          "page": 42,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/042.webp"
+        },
+        {
+          "page": 43,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/043.webp"
+        },
+        {
+          "page": 44,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/044.webp"
+        },
+        {
+          "page": 45,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/045.webp"
+        },
+        {
+          "page": 46,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e174c7f83eb8e6237ffde64916eae716/046.webp"
+        }
+      ],
+      "page_count": 46
+    },
+    {
+      "number": 2.0,
+      "title": "Capitulo 2",
+      "slug": "capitulo-2",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-2/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/019.webp"
+        },
+        {
+          "page": 20,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/020.webp"
+        },
+        {
+          "page": 21,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/021.webp"
+        },
+        {
+          "page": 22,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/022.webp"
+        },
+        {
+          "page": 23,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/023.webp"
+        },
+        {
+          "page": 24,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/024.webp"
+        },
+        {
+          "page": 25,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/833702062d1cc530a424464111530632/025.webp"
+        }
+      ],
+      "page_count": 25
+    },
+    {
+      "number": 3.0,
+      "title": "Capitulo 3",
+      "slug": "capitulo-3",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-3/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/db3ef8c65dfc779f4e7b44b098ac7ff3/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/db3ef8c65dfc779f4e7b44b098ac7ff3/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/db3ef8c65dfc779f4e7b44b098ac7ff3/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/db3ef8c65dfc779f4e7b44b098ac7ff3/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/db3ef8c65dfc779f4e7b44b098ac7ff3/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/db3ef8c65dfc779f4e7b44b098ac7ff3/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/db3ef8c65dfc779f4e7b44b098ac7ff3/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/db3ef8c65dfc779f4e7b44b098ac7ff3/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/db3ef8c65dfc779f4e7b44b098ac7ff3/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/db3ef8c65dfc779f4e7b44b098ac7ff3/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/db3ef8c65dfc779f4e7b44b098ac7ff3/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/db3ef8c65dfc779f4e7b44b098ac7ff3/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/db3ef8c65dfc779f4e7b44b098ac7ff3/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/db3ef8c65dfc779f4e7b44b098ac7ff3/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/db3ef8c65dfc779f4e7b44b098ac7ff3/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/db3ef8c65dfc779f4e7b44b098ac7ff3/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/db3ef8c65dfc779f4e7b44b098ac7ff3/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/db3ef8c65dfc779f4e7b44b098ac7ff3/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/db3ef8c65dfc779f4e7b44b098ac7ff3/019.webp"
+        },
+        {
+          "page": 20,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/db3ef8c65dfc779f4e7b44b098ac7ff3/020.webp"
+        }
+      ],
+      "page_count": 20
+    },
+    {
+      "number": 4.0,
+      "title": "Capitulo 4",
+      "slug": "capitulo-4",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-4/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8835a8023fd92b57123b96afa6aaff1a/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8835a8023fd92b57123b96afa6aaff1a/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8835a8023fd92b57123b96afa6aaff1a/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8835a8023fd92b57123b96afa6aaff1a/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8835a8023fd92b57123b96afa6aaff1a/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8835a8023fd92b57123b96afa6aaff1a/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8835a8023fd92b57123b96afa6aaff1a/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8835a8023fd92b57123b96afa6aaff1a/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8835a8023fd92b57123b96afa6aaff1a/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8835a8023fd92b57123b96afa6aaff1a/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8835a8023fd92b57123b96afa6aaff1a/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8835a8023fd92b57123b96afa6aaff1a/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8835a8023fd92b57123b96afa6aaff1a/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8835a8023fd92b57123b96afa6aaff1a/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8835a8023fd92b57123b96afa6aaff1a/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8835a8023fd92b57123b96afa6aaff1a/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8835a8023fd92b57123b96afa6aaff1a/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8835a8023fd92b57123b96afa6aaff1a/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8835a8023fd92b57123b96afa6aaff1a/019.webp"
+        },
+        {
+          "page": 20,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8835a8023fd92b57123b96afa6aaff1a/020.webp"
+        }
+      ],
+      "page_count": 20
+    },
+    {
+      "number": 5.0,
+      "title": "Capitulo 5",
+      "slug": "capitulo-5",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-5/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ce29661da0539b65b590e28071ea8fc8/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ce29661da0539b65b590e28071ea8fc8/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ce29661da0539b65b590e28071ea8fc8/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ce29661da0539b65b590e28071ea8fc8/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ce29661da0539b65b590e28071ea8fc8/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ce29661da0539b65b590e28071ea8fc8/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ce29661da0539b65b590e28071ea8fc8/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ce29661da0539b65b590e28071ea8fc8/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ce29661da0539b65b590e28071ea8fc8/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ce29661da0539b65b590e28071ea8fc8/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ce29661da0539b65b590e28071ea8fc8/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ce29661da0539b65b590e28071ea8fc8/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ce29661da0539b65b590e28071ea8fc8/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ce29661da0539b65b590e28071ea8fc8/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ce29661da0539b65b590e28071ea8fc8/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ce29661da0539b65b590e28071ea8fc8/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ce29661da0539b65b590e28071ea8fc8/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ce29661da0539b65b590e28071ea8fc8/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ce29661da0539b65b590e28071ea8fc8/019.webp"
+        }
+      ],
+      "page_count": 19
+    },
+    {
+      "number": 6.0,
+      "title": "Capitulo 6",
+      "slug": "capitulo-6",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-6/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d31af8a573c5aa6f819aff01e52c075b/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d31af8a573c5aa6f819aff01e52c075b/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d31af8a573c5aa6f819aff01e52c075b/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d31af8a573c5aa6f819aff01e52c075b/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d31af8a573c5aa6f819aff01e52c075b/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d31af8a573c5aa6f819aff01e52c075b/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d31af8a573c5aa6f819aff01e52c075b/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d31af8a573c5aa6f819aff01e52c075b/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d31af8a573c5aa6f819aff01e52c075b/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d31af8a573c5aa6f819aff01e52c075b/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d31af8a573c5aa6f819aff01e52c075b/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d31af8a573c5aa6f819aff01e52c075b/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d31af8a573c5aa6f819aff01e52c075b/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d31af8a573c5aa6f819aff01e52c075b/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d31af8a573c5aa6f819aff01e52c075b/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d31af8a573c5aa6f819aff01e52c075b/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d31af8a573c5aa6f819aff01e52c075b/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d31af8a573c5aa6f819aff01e52c075b/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d31af8a573c5aa6f819aff01e52c075b/019.webp"
+        }
+      ],
+      "page_count": 19
+    },
+    {
+      "number": 7.0,
+      "title": "Capitulo 7",
+      "slug": "capitulo-7",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-7/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8999121cb2adc62ec7eb5ca1fba4c329/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8999121cb2adc62ec7eb5ca1fba4c329/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8999121cb2adc62ec7eb5ca1fba4c329/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8999121cb2adc62ec7eb5ca1fba4c329/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8999121cb2adc62ec7eb5ca1fba4c329/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8999121cb2adc62ec7eb5ca1fba4c329/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8999121cb2adc62ec7eb5ca1fba4c329/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8999121cb2adc62ec7eb5ca1fba4c329/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8999121cb2adc62ec7eb5ca1fba4c329/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8999121cb2adc62ec7eb5ca1fba4c329/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8999121cb2adc62ec7eb5ca1fba4c329/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8999121cb2adc62ec7eb5ca1fba4c329/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8999121cb2adc62ec7eb5ca1fba4c329/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8999121cb2adc62ec7eb5ca1fba4c329/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8999121cb2adc62ec7eb5ca1fba4c329/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8999121cb2adc62ec7eb5ca1fba4c329/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8999121cb2adc62ec7eb5ca1fba4c329/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8999121cb2adc62ec7eb5ca1fba4c329/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/8999121cb2adc62ec7eb5ca1fba4c329/019.webp"
+        }
+      ],
+      "page_count": 19
+    },
+    {
+      "number": 8.0,
+      "title": "Capitulo 8",
+      "slug": "capitulo-8",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-8/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b2bda002729046309ec1470e91522dd2/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b2bda002729046309ec1470e91522dd2/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b2bda002729046309ec1470e91522dd2/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b2bda002729046309ec1470e91522dd2/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b2bda002729046309ec1470e91522dd2/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b2bda002729046309ec1470e91522dd2/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b2bda002729046309ec1470e91522dd2/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b2bda002729046309ec1470e91522dd2/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b2bda002729046309ec1470e91522dd2/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b2bda002729046309ec1470e91522dd2/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b2bda002729046309ec1470e91522dd2/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b2bda002729046309ec1470e91522dd2/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b2bda002729046309ec1470e91522dd2/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b2bda002729046309ec1470e91522dd2/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b2bda002729046309ec1470e91522dd2/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b2bda002729046309ec1470e91522dd2/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b2bda002729046309ec1470e91522dd2/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b2bda002729046309ec1470e91522dd2/018.webp"
+        }
+      ],
+      "page_count": 18
+    },
+    {
+      "number": 9.0,
+      "title": "Capitulo 9",
+      "slug": "capitulo-9",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-9/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0c2f82f9ee495f25db2e8d4ece1c9eed/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0c2f82f9ee495f25db2e8d4ece1c9eed/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0c2f82f9ee495f25db2e8d4ece1c9eed/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0c2f82f9ee495f25db2e8d4ece1c9eed/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0c2f82f9ee495f25db2e8d4ece1c9eed/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0c2f82f9ee495f25db2e8d4ece1c9eed/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0c2f82f9ee495f25db2e8d4ece1c9eed/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0c2f82f9ee495f25db2e8d4ece1c9eed/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0c2f82f9ee495f25db2e8d4ece1c9eed/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0c2f82f9ee495f25db2e8d4ece1c9eed/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0c2f82f9ee495f25db2e8d4ece1c9eed/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0c2f82f9ee495f25db2e8d4ece1c9eed/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0c2f82f9ee495f25db2e8d4ece1c9eed/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0c2f82f9ee495f25db2e8d4ece1c9eed/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0c2f82f9ee495f25db2e8d4ece1c9eed/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0c2f82f9ee495f25db2e8d4ece1c9eed/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0c2f82f9ee495f25db2e8d4ece1c9eed/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0c2f82f9ee495f25db2e8d4ece1c9eed/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0c2f82f9ee495f25db2e8d4ece1c9eed/019.webp"
+        }
+      ],
+      "page_count": 19
+    },
+    {
+      "number": 10.0,
+      "title": "Capitulo 10",
+      "slug": "capitulo-10",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-10/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6106551f45f3e54b5f4ffbe7f13c3c94/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6106551f45f3e54b5f4ffbe7f13c3c94/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6106551f45f3e54b5f4ffbe7f13c3c94/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6106551f45f3e54b5f4ffbe7f13c3c94/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6106551f45f3e54b5f4ffbe7f13c3c94/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6106551f45f3e54b5f4ffbe7f13c3c94/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6106551f45f3e54b5f4ffbe7f13c3c94/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6106551f45f3e54b5f4ffbe7f13c3c94/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6106551f45f3e54b5f4ffbe7f13c3c94/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6106551f45f3e54b5f4ffbe7f13c3c94/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6106551f45f3e54b5f4ffbe7f13c3c94/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6106551f45f3e54b5f4ffbe7f13c3c94/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6106551f45f3e54b5f4ffbe7f13c3c94/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6106551f45f3e54b5f4ffbe7f13c3c94/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6106551f45f3e54b5f4ffbe7f13c3c94/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6106551f45f3e54b5f4ffbe7f13c3c94/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6106551f45f3e54b5f4ffbe7f13c3c94/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6106551f45f3e54b5f4ffbe7f13c3c94/018.webp"
+        }
+      ],
+      "page_count": 18
+    },
+    {
+      "number": 11.0,
+      "title": "Capitulo 11",
+      "slug": "capitulo-11",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-11/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/901f85b93e1fa1c4c90fafb903893c75/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/901f85b93e1fa1c4c90fafb903893c75/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/901f85b93e1fa1c4c90fafb903893c75/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/901f85b93e1fa1c4c90fafb903893c75/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/901f85b93e1fa1c4c90fafb903893c75/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/901f85b93e1fa1c4c90fafb903893c75/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/901f85b93e1fa1c4c90fafb903893c75/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/901f85b93e1fa1c4c90fafb903893c75/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/901f85b93e1fa1c4c90fafb903893c75/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/901f85b93e1fa1c4c90fafb903893c75/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/901f85b93e1fa1c4c90fafb903893c75/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/901f85b93e1fa1c4c90fafb903893c75/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/901f85b93e1fa1c4c90fafb903893c75/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/901f85b93e1fa1c4c90fafb903893c75/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/901f85b93e1fa1c4c90fafb903893c75/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/901f85b93e1fa1c4c90fafb903893c75/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/901f85b93e1fa1c4c90fafb903893c75/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/901f85b93e1fa1c4c90fafb903893c75/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/901f85b93e1fa1c4c90fafb903893c75/019.webp"
+        }
+      ],
+      "page_count": 19
+    },
+    {
+      "number": 12.0,
+      "title": "Capitulo 12",
+      "slug": "capitulo-12",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-12/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/019.webp"
+        },
+        {
+          "page": 20,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/020.webp"
+        },
+        {
+          "page": 21,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/021.webp"
+        },
+        {
+          "page": 22,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/022.webp"
+        },
+        {
+          "page": 23,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/023.webp"
+        },
+        {
+          "page": 24,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/dc93051ca836c4afa7b7a71238f8af53/024.webp"
+        }
+      ],
+      "page_count": 24
+    },
+    {
+      "number": 13.0,
+      "title": "Capitulo 13",
+      "slug": "capitulo-13",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-13/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/019.webp"
+        },
+        {
+          "page": 20,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/020.webp"
+        },
+        {
+          "page": 21,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/021.webp"
+        },
+        {
+          "page": 22,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/022.webp"
+        },
+        {
+          "page": 23,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/97b440d816caee89e708f4da7217ba5a/023.webp"
+        }
+      ],
+      "page_count": 23
+    },
+    {
+      "number": 14.0,
+      "title": "Capitulo 14",
+      "slug": "capitulo-14",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-14/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e5d75a53e804349a06f62f9186030cf4/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e5d75a53e804349a06f62f9186030cf4/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e5d75a53e804349a06f62f9186030cf4/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e5d75a53e804349a06f62f9186030cf4/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e5d75a53e804349a06f62f9186030cf4/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e5d75a53e804349a06f62f9186030cf4/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e5d75a53e804349a06f62f9186030cf4/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e5d75a53e804349a06f62f9186030cf4/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e5d75a53e804349a06f62f9186030cf4/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e5d75a53e804349a06f62f9186030cf4/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e5d75a53e804349a06f62f9186030cf4/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e5d75a53e804349a06f62f9186030cf4/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e5d75a53e804349a06f62f9186030cf4/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e5d75a53e804349a06f62f9186030cf4/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e5d75a53e804349a06f62f9186030cf4/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e5d75a53e804349a06f62f9186030cf4/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e5d75a53e804349a06f62f9186030cf4/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e5d75a53e804349a06f62f9186030cf4/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e5d75a53e804349a06f62f9186030cf4/019.webp"
+        }
+      ],
+      "page_count": 19
+    },
+    {
+      "number": 15.0,
+      "title": "Capitulo 15",
+      "slug": "capitulo-15",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-15/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/cf451c7c16591a4b77b4c45355c078a8/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/cf451c7c16591a4b77b4c45355c078a8/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/cf451c7c16591a4b77b4c45355c078a8/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/cf451c7c16591a4b77b4c45355c078a8/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/cf451c7c16591a4b77b4c45355c078a8/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/cf451c7c16591a4b77b4c45355c078a8/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/cf451c7c16591a4b77b4c45355c078a8/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/cf451c7c16591a4b77b4c45355c078a8/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/cf451c7c16591a4b77b4c45355c078a8/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/cf451c7c16591a4b77b4c45355c078a8/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/cf451c7c16591a4b77b4c45355c078a8/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/cf451c7c16591a4b77b4c45355c078a8/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/cf451c7c16591a4b77b4c45355c078a8/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/cf451c7c16591a4b77b4c45355c078a8/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/cf451c7c16591a4b77b4c45355c078a8/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/cf451c7c16591a4b77b4c45355c078a8/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/cf451c7c16591a4b77b4c45355c078a8/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/cf451c7c16591a4b77b4c45355c078a8/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/cf451c7c16591a4b77b4c45355c078a8/019.webp"
+        }
+      ],
+      "page_count": 19
+    },
+    {
+      "number": 16.0,
+      "title": "Capitulo 16",
+      "slug": "capitulo-16",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-16/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ebcd1a0562bce687e1e711d1e2c9958e/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ebcd1a0562bce687e1e711d1e2c9958e/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ebcd1a0562bce687e1e711d1e2c9958e/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ebcd1a0562bce687e1e711d1e2c9958e/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ebcd1a0562bce687e1e711d1e2c9958e/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ebcd1a0562bce687e1e711d1e2c9958e/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ebcd1a0562bce687e1e711d1e2c9958e/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ebcd1a0562bce687e1e711d1e2c9958e/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ebcd1a0562bce687e1e711d1e2c9958e/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ebcd1a0562bce687e1e711d1e2c9958e/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ebcd1a0562bce687e1e711d1e2c9958e/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ebcd1a0562bce687e1e711d1e2c9958e/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ebcd1a0562bce687e1e711d1e2c9958e/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ebcd1a0562bce687e1e711d1e2c9958e/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ebcd1a0562bce687e1e711d1e2c9958e/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ebcd1a0562bce687e1e711d1e2c9958e/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ebcd1a0562bce687e1e711d1e2c9958e/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ebcd1a0562bce687e1e711d1e2c9958e/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ebcd1a0562bce687e1e711d1e2c9958e/019.webp"
+        }
+      ],
+      "page_count": 19
+    },
+    {
+      "number": 17.0,
+      "title": "Capitulo 17",
+      "slug": "capitulo-17",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-17/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/019.webp"
+        },
+        {
+          "page": 20,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/020.webp"
+        },
+        {
+          "page": 21,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/021.webp"
+        },
+        {
+          "page": 22,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/022.webp"
+        },
+        {
+          "page": 23,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/f7e74b3297af0dc45113c94aaa7e5ced/023.webp"
+        }
+      ],
+      "page_count": 23
+    },
+    {
+      "number": 18.0,
+      "title": "Capitulo 18",
+      "slug": "capitulo-18",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-18/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/00aff37e193e46edfba97f183cb1b424/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/00aff37e193e46edfba97f183cb1b424/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/00aff37e193e46edfba97f183cb1b424/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/00aff37e193e46edfba97f183cb1b424/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/00aff37e193e46edfba97f183cb1b424/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/00aff37e193e46edfba97f183cb1b424/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/00aff37e193e46edfba97f183cb1b424/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/00aff37e193e46edfba97f183cb1b424/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/00aff37e193e46edfba97f183cb1b424/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/00aff37e193e46edfba97f183cb1b424/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/00aff37e193e46edfba97f183cb1b424/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/00aff37e193e46edfba97f183cb1b424/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/00aff37e193e46edfba97f183cb1b424/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/00aff37e193e46edfba97f183cb1b424/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/00aff37e193e46edfba97f183cb1b424/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/00aff37e193e46edfba97f183cb1b424/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/00aff37e193e46edfba97f183cb1b424/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/00aff37e193e46edfba97f183cb1b424/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/00aff37e193e46edfba97f183cb1b424/019.webp"
+        },
+        {
+          "page": 20,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/00aff37e193e46edfba97f183cb1b424/020.webp"
+        }
+      ],
+      "page_count": 20
+    },
+    {
+      "number": 19.0,
+      "title": "Capitulo 19",
+      "slug": "capitulo-19",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-19/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/5a5d42efb2a4bc34ba7b2e61503935f6/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/5a5d42efb2a4bc34ba7b2e61503935f6/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/5a5d42efb2a4bc34ba7b2e61503935f6/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/5a5d42efb2a4bc34ba7b2e61503935f6/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/5a5d42efb2a4bc34ba7b2e61503935f6/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/5a5d42efb2a4bc34ba7b2e61503935f6/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/5a5d42efb2a4bc34ba7b2e61503935f6/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/5a5d42efb2a4bc34ba7b2e61503935f6/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/5a5d42efb2a4bc34ba7b2e61503935f6/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/5a5d42efb2a4bc34ba7b2e61503935f6/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/5a5d42efb2a4bc34ba7b2e61503935f6/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/5a5d42efb2a4bc34ba7b2e61503935f6/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/5a5d42efb2a4bc34ba7b2e61503935f6/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/5a5d42efb2a4bc34ba7b2e61503935f6/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/5a5d42efb2a4bc34ba7b2e61503935f6/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/5a5d42efb2a4bc34ba7b2e61503935f6/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/5a5d42efb2a4bc34ba7b2e61503935f6/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/5a5d42efb2a4bc34ba7b2e61503935f6/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/5a5d42efb2a4bc34ba7b2e61503935f6/019.webp"
+        },
+        {
+          "page": 20,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/5a5d42efb2a4bc34ba7b2e61503935f6/020.webp"
+        }
+      ],
+      "page_count": 20
+    },
+    {
+      "number": 20.0,
+      "title": "Capitulo 20",
+      "slug": "capitulo-20",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-20/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/551cf2d65cdcfeedc1626cd88c581b64/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/551cf2d65cdcfeedc1626cd88c581b64/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/551cf2d65cdcfeedc1626cd88c581b64/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/551cf2d65cdcfeedc1626cd88c581b64/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/551cf2d65cdcfeedc1626cd88c581b64/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/551cf2d65cdcfeedc1626cd88c581b64/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/551cf2d65cdcfeedc1626cd88c581b64/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/551cf2d65cdcfeedc1626cd88c581b64/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/551cf2d65cdcfeedc1626cd88c581b64/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/551cf2d65cdcfeedc1626cd88c581b64/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/551cf2d65cdcfeedc1626cd88c581b64/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/551cf2d65cdcfeedc1626cd88c581b64/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/551cf2d65cdcfeedc1626cd88c581b64/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/551cf2d65cdcfeedc1626cd88c581b64/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/551cf2d65cdcfeedc1626cd88c581b64/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/551cf2d65cdcfeedc1626cd88c581b64/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/551cf2d65cdcfeedc1626cd88c581b64/017.webp"
+        }
+      ],
+      "page_count": 17
+    },
+    {
+      "number": 21.0,
+      "title": "Capitulo 21",
+      "slug": "capitulo-21",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-21/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b5d47411ed69c9b1386f20181c3b0deb/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b5d47411ed69c9b1386f20181c3b0deb/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b5d47411ed69c9b1386f20181c3b0deb/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b5d47411ed69c9b1386f20181c3b0deb/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b5d47411ed69c9b1386f20181c3b0deb/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b5d47411ed69c9b1386f20181c3b0deb/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b5d47411ed69c9b1386f20181c3b0deb/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b5d47411ed69c9b1386f20181c3b0deb/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b5d47411ed69c9b1386f20181c3b0deb/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b5d47411ed69c9b1386f20181c3b0deb/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b5d47411ed69c9b1386f20181c3b0deb/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b5d47411ed69c9b1386f20181c3b0deb/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b5d47411ed69c9b1386f20181c3b0deb/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b5d47411ed69c9b1386f20181c3b0deb/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b5d47411ed69c9b1386f20181c3b0deb/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/b5d47411ed69c9b1386f20181c3b0deb/016.webp"
+        }
+      ],
+      "page_count": 16
+    },
+    {
+      "number": 22.0,
+      "title": "Capitulo 22",
+      "slug": "capitulo-22",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-22/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/751d35bb6fd0b5969be446d6b45e92d8/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/751d35bb6fd0b5969be446d6b45e92d8/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/751d35bb6fd0b5969be446d6b45e92d8/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/751d35bb6fd0b5969be446d6b45e92d8/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/751d35bb6fd0b5969be446d6b45e92d8/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/751d35bb6fd0b5969be446d6b45e92d8/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/751d35bb6fd0b5969be446d6b45e92d8/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/751d35bb6fd0b5969be446d6b45e92d8/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/751d35bb6fd0b5969be446d6b45e92d8/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/751d35bb6fd0b5969be446d6b45e92d8/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/751d35bb6fd0b5969be446d6b45e92d8/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/751d35bb6fd0b5969be446d6b45e92d8/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/751d35bb6fd0b5969be446d6b45e92d8/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/751d35bb6fd0b5969be446d6b45e92d8/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/751d35bb6fd0b5969be446d6b45e92d8/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/751d35bb6fd0b5969be446d6b45e92d8/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/751d35bb6fd0b5969be446d6b45e92d8/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/751d35bb6fd0b5969be446d6b45e92d8/018.webp"
+        }
+      ],
+      "page_count": 18
+    },
+    {
+      "number": 23.0,
+      "title": "Capitulo 23",
+      "slug": "capitulo-23",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-23/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/019.webp"
+        },
+        {
+          "page": 20,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/020.webp"
+        },
+        {
+          "page": 21,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/69619df37992f5e36dc2b473b6f69911/021.webp"
+        }
+      ],
+      "page_count": 21
+    },
+    {
+      "number": 24.0,
+      "title": "Capitulo 24",
+      "slug": "capitulo-24",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-24/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ead6fd3508848f55b810cc385473f5c3/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ead6fd3508848f55b810cc385473f5c3/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ead6fd3508848f55b810cc385473f5c3/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ead6fd3508848f55b810cc385473f5c3/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ead6fd3508848f55b810cc385473f5c3/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ead6fd3508848f55b810cc385473f5c3/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ead6fd3508848f55b810cc385473f5c3/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ead6fd3508848f55b810cc385473f5c3/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ead6fd3508848f55b810cc385473f5c3/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ead6fd3508848f55b810cc385473f5c3/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ead6fd3508848f55b810cc385473f5c3/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ead6fd3508848f55b810cc385473f5c3/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ead6fd3508848f55b810cc385473f5c3/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ead6fd3508848f55b810cc385473f5c3/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ead6fd3508848f55b810cc385473f5c3/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ead6fd3508848f55b810cc385473f5c3/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ead6fd3508848f55b810cc385473f5c3/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ead6fd3508848f55b810cc385473f5c3/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ead6fd3508848f55b810cc385473f5c3/019.webp"
+        },
+        {
+          "page": 20,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/ead6fd3508848f55b810cc385473f5c3/020.webp"
+        }
+      ],
+      "page_count": 20
+    },
+    {
+      "number": 25.0,
+      "title": "Capitulo 25",
+      "slug": "capitulo-25",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-25/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/019.webp"
+        },
+        {
+          "page": 20,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/020.webp"
+        },
+        {
+          "page": 21,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/021.webp"
+        },
+        {
+          "page": 22,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/022.webp"
+        },
+        {
+          "page": 23,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/d005541b24618a7dcaa583a4f9185629/023.webp"
+        }
+      ],
+      "page_count": 23
+    },
+    {
+      "number": 26.0,
+      "title": "Capitulo 26",
+      "slug": "capitulo-26",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-26/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/019.webp"
+        },
+        {
+          "page": 20,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/020.webp"
+        },
+        {
+          "page": 21,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/021.webp"
+        },
+        {
+          "page": 22,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/022.webp"
+        },
+        {
+          "page": 23,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/683757d6cf161cf6974c32b4c4e09418/023.webp"
+        }
+      ],
+      "page_count": 23
+    },
+    {
+      "number": 27.0,
+      "title": "Capitulo 27",
+      "slug": "capitulo-27",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-27/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/019.webp"
+        },
+        {
+          "page": 20,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/020.webp"
+        },
+        {
+          "page": 21,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/021.webp"
+        },
+        {
+          "page": 22,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/022.webp"
+        },
+        {
+          "page": 23,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/023.webp"
+        },
+        {
+          "page": 24,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/024.webp"
+        },
+        {
+          "page": 25,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/025.webp"
+        },
+        {
+          "page": 26,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/026.webp"
+        },
+        {
+          "page": 27,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/0320de38df03686b96fa1474ebdc8275/027.webp"
+        }
+      ],
+      "page_count": 27
+    },
+    {
+      "number": 28.0,
+      "title": "Capitulo 28",
+      "slug": "capitulo-28",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-28/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/019.webp"
+        },
+        {
+          "page": 20,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/020.webp"
+        },
+        {
+          "page": 21,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/c0434aecc7eb053240df522f73edffe1/021.webp"
+        }
+      ],
+      "page_count": 21
+    },
+    {
+      "number": 29.0,
+      "title": "Capitulo 29",
+      "slug": "capitulo-29",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-29/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6a04a9443901973ef720f6df9d9d82aa/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6a04a9443901973ef720f6df9d9d82aa/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6a04a9443901973ef720f6df9d9d82aa/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6a04a9443901973ef720f6df9d9d82aa/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6a04a9443901973ef720f6df9d9d82aa/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6a04a9443901973ef720f6df9d9d82aa/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6a04a9443901973ef720f6df9d9d82aa/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6a04a9443901973ef720f6df9d9d82aa/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6a04a9443901973ef720f6df9d9d82aa/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6a04a9443901973ef720f6df9d9d82aa/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6a04a9443901973ef720f6df9d9d82aa/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6a04a9443901973ef720f6df9d9d82aa/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6a04a9443901973ef720f6df9d9d82aa/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6a04a9443901973ef720f6df9d9d82aa/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6a04a9443901973ef720f6df9d9d82aa/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6a04a9443901973ef720f6df9d9d82aa/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6a04a9443901973ef720f6df9d9d82aa/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6a04a9443901973ef720f6df9d9d82aa/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/6a04a9443901973ef720f6df9d9d82aa/019.webp"
+        }
+      ],
+      "page_count": 19
+    },
+    {
+      "number": 30.0,
+      "title": "Capitulo 30",
+      "slug": "capitulo-30",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-30/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/019.webp"
+        },
+        {
+          "page": 20,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/020.webp"
+        },
+        {
+          "page": 21,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/021.webp"
+        },
+        {
+          "page": 22,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/022.webp"
+        },
+        {
+          "page": 23,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/57b8961bf3d1f233e33caa7ebf7848f3/023.webp"
+        }
+      ],
+      "page_count": 23
+    },
+    {
+      "number": 31.0,
+      "title": "Capitulo 31",
+      "slug": "capitulo-31",
+      "url": "https://mangalivre.to/manga/fantasista/capitulo-31/",
+      "date": "2025-07-29",
+      "pages": [
+        {
+          "page": 1,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/001.webp"
+        },
+        {
+          "page": 2,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/002.webp"
+        },
+        {
+          "page": 3,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/003.webp"
+        },
+        {
+          "page": 4,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/004.webp"
+        },
+        {
+          "page": 5,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/005.webp"
+        },
+        {
+          "page": 6,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/006.webp"
+        },
+        {
+          "page": 7,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/007.webp"
+        },
+        {
+          "page": 8,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/008.webp"
+        },
+        {
+          "page": 9,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/009.webp"
+        },
+        {
+          "page": 10,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/010.webp"
+        },
+        {
+          "page": 11,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/011.webp"
+        },
+        {
+          "page": 12,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/012.webp"
+        },
+        {
+          "page": 13,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/013.webp"
+        },
+        {
+          "page": 14,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/014.webp"
+        },
+        {
+          "page": 15,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/015.webp"
+        },
+        {
+          "page": 16,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/016.webp"
+        },
+        {
+          "page": 17,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/017.webp"
+        },
+        {
+          "page": 18,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/018.webp"
+        },
+        {
+          "page": 19,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/019.webp"
+        },
+        {
+          "page": 20,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/020.webp"
+        },
+        {
+          "page": 21,
+          "url": "https://mangalivre.to/wp-content/uploads/WP-manga/data/manga_68882d4aaf375/e0821ff6820dac016edacc6f7667a2be/021.webp"
+        }
+      ],
+      "page_count": 21
+    }
+  ],
+  "source_lastmod": "2025-07-29T02:12:25+00:00",
+  "chapter_count": 31,
+  "scraped_at": "2026-12-13T19:53:59+00:00"
+}
