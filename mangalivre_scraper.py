@@ -320,19 +320,17 @@ class BlockedError(RuntimeError):
     pass
 
 
+class RobotsError(BlockedError):
+    pass
+
+
 class Fetcher:
     def __init__(self, delay=1.0, retries=4, timeout=30, respect_robots=True):
         self.delay, self.retries, self.timeout = delay, retries, timeout
         self._tl = threading.local()
         self._lock = threading.Lock()
         self._next_slot = 0.0
-        self.rp = None
-        if respect_robots:
-            try:
-                self.rp = robotparser.RobotFileParser(urljoin(BASE, "robots.txt"))
-                self.rp.read()
-            except Exception:
-                self.rp = None
+        self.rp = self._load_robots() if respect_robots else None
 
     @property
     def session(self):
@@ -341,6 +339,36 @@ class Fetcher:
             s.headers.update({"User-Agent": USER_AGENT, "Accept-Language": "pt-PT,pt;q=0.9"})
             self._tl.s = s
         return self._tl.s
+
+    def _load_robots(self):
+        """Le o robots.txt segundo o RFC 9309: 200 = aplicar regras; 4xx = sem regras
+        (ex.: 403 de bloqueio de IP nao e uma regra do site); 5xx/erro = parar."""
+        url = urljoin(BASE, "robots.txt")
+        status, text = None, ""
+        for attempt in range(3):
+            try:
+                r = self.session.get(url, timeout=self.timeout)
+                status, text = r.status_code, r.text
+                if status < 500:
+                    break
+            except requests.RequestException:
+                status = None
+            time.sleep(2 * (attempt + 1))
+        if status == 200:
+            rp = robotparser.RobotFileParser()
+            rp.parse(text.splitlines())
+            if rp.can_fetch(USER_AGENT, BASE):
+                log("[robots] robots.txt lido (HTTP 200): acesso permitido")
+            else:
+                shown = "\n".join("    " + l for l in text.splitlines()[:12])
+                log("[robots] robots.txt (HTTP 200) NAO permite este acesso. Conteudo:\n" + shown)
+            return rp
+        if status is not None and 400 <= status < 500:
+            hint = (" Um 403 aqui costuma ser bloqueio do IP do servidor (Cloudflare), nao uma regra do site."
+                    if status in (401, 403) else "")
+            log(f"[robots] robots.txt devolveu HTTP {status}: sem regras utilizaveis.{hint} A continuar.")
+            return None
+        raise RobotsError(f"Nao consegui ler o robots.txt (estado: {status}). Por prudencia, parei.")
 
     def allowed(self, url):
         return self.rp is None or self.rp.can_fetch(USER_AGENT, url)
@@ -355,7 +383,9 @@ class Fetcher:
 
     def request(self, method, url, **kw):
         if not self.allowed(url):
-            raise PermissionError(f"robots.txt nao permite: {url}")
+            raise RobotsError(
+                f"O robots.txt do site nao permite aceder a {url}. Parei e nao fiz o pedido. "
+                "A opcao --ignore-robots existe, mas passa por cima do pedido do site: decisao tua.")
         last = None
         for attempt in range(1, self.retries + 1):
             self._wait()
@@ -435,6 +465,9 @@ class SplitStore:
         self.genres, self.genre_index = g.get("genres", []), g.get("genre_index", {})
         self._dirty, self._last_flush = False, time.time()
 
+    def summaries(self):
+        return list(self.index.values())
+
     def get(self, slug):
         return read_json(os.path.join(self.root, "mangas", f"{slug}.json"), None)
 
@@ -464,6 +497,9 @@ class SingleStore:
         self.mangas = {m["slug"]: m for m in db.get("mangas", [])}
         self.genres, self.genre_index = db.get("genres", []), db.get("genre_index", {})
         self._dirty, self._last_flush = False, time.time()
+
+    def summaries(self):
+        return list(self.mangas.values())
 
     def get(self, slug):
         return self.mangas.get(slug)
@@ -545,16 +581,102 @@ def discover_genres(f):
     return []
 
 
-def needs_detail(old, entry, refresh):
-    """So volta a pedir a pagina do manga se for novo ou tiver capitulos novos."""
+MANGA_URL_RE = re.compile(r"^https?://[^/]+/manga/([^/]+)/?$")
+SKIP_SITEMAPS = re.compile(r"genre|genero|author|autor|artist|tag|categor|release|ano-de|page|post-sitemap|attachment", re.I)
+
+
+def discover_via_sitemap(f):
+    """Lista de mangas a partir do sitemap XML (Yoast: /sitemap_index.xml)."""
+    index_xml = None
+    for path in ("sitemap_index.xml", "wp-sitemap.xml", "sitemap.xml"):
+        try:
+            index_xml = f.get(urljoin(BASE, path))
+            break
+        except FileNotFoundError:
+            continue
+    if not index_xml:
+        return []
+    soup = BeautifulSoup(index_xml, "xml")
+    children = [clean(l.get_text()) for l in soup.select("sitemap > loc")]
+    if not children:                      # ja e um sitemap de URLs
+        children = [None]
+    entries, seen = [], set()
+    for child in children:
+        if child is not None and SKIP_SITEMAPS.search(child):
+            continue
+        xml = index_xml if child is None else f.get(child)
+        for u in BeautifulSoup(xml, "xml").select("url"):
+            loc = clean(u.find("loc").get_text()) if u.find("loc") else ""
+            m = MANGA_URL_RE.match(loc)
+            if m and m[1] not in seen:
+                seen.add(m[1])
+                lm = u.find("lastmod")
+                entries.append({"slug": m[1], "url": loc if loc.endswith("/") else loc + "/",
+                                "lastmod": clean(lm.get_text()) if lm else None,
+                                "latest_chapters": []})
+    entries.sort(key=lambda e: e["lastmod"] or "", reverse=True)   # mais recentes primeiro
+    return entries
+
+
+def discover_via_rest(f, per_page=100, max_pages=500):
+    """Lista de mangas pela REST API do WordPress (so funciona se o tipo 'wp-manga'
+    estiver exposto; muitos sites nao expoem)."""
+    entries, seen = [], set()
+    for page in range(1, max_pages + 1):
+        url = urljoin(BASE, f"wp-json/wp/v2/wp-manga?per_page={per_page}&page={page}"
+                            "&orderby=modified&order=desc&_fields=id,slug,link,modified,title")
+        try:
+            data = json.loads(f.get(url))
+        except (FileNotFoundError, requests.RequestException, RuntimeError, ValueError):
+            break
+        if not isinstance(data, list) or not data:
+            break
+        for it in data:
+            slug, link = it.get("slug"), it.get("link")
+            if slug and link and slug not in seen:
+                seen.add(slug)
+                entries.append({"id": it.get("id"), "slug": slug, "url": link,
+                                "lastmod": it.get("modified"), "latest_chapters": []})
+    return entries
+
+
+def needs_detail(old, entry, refresh, recheck_days=7):
+    """So volta a pedir a pagina do manga se for novo, tiver capitulos novos,
+    o sitemap indicar alteracao ou os dados forem antigos."""
     if refresh or not old or not old.get("chapters"):
         return True
     known = {c["url"] for c in old["chapters"]}
-    return any(c["url"] not in known for c in entry.get("latest_chapters", []))
+    if any(c["url"] not in known for c in entry.get("latest_chapters", [])):
+        return True
+    if entry.get("lastmod") and entry["lastmod"] != old.get("source_lastmod"):
+        return True
+    if recheck_days and old.get("scraped_at"):
+        try:
+            age = datetime.now(timezone.utc) - datetime.fromisoformat(old["scraped_at"])
+            if age.days >= recheck_days:
+                return True
+        except ValueError:
+            return True
+    return False
 
 
-def fetch_manga(f, url, existing=None):
+def rebuild_genre_index(store, genres):
+    idx = {}
+    for e in store.summaries():
+        for g in e.get("genres", []):
+            idx.setdefault(g["slug"], []).append(e["slug"])
+    known = {g["slug"] for g in genres}
+    for slug, name in {g["slug"]: g["name"] for e in store.summaries() for g in e.get("genres", [])}.items():
+        if slug not in known:
+            genres.append({"slug": slug, "name": name, "url": urljoin(BASE, f"genero/{slug}/")})
+    for g in genres:
+        g["manga_count"] = len(idx.get(g["slug"], []))
+    return genres, idx
+
+
+def fetch_manga(f, url, existing=None, lastmod=None):
     m = parse_manga(f.get(url), url)
+    m["source_lastmod"] = lastmod
     if not m["chapters"]:   # fallback AJAX do Madara
         try:
             ajax = f.post(urljoin(url, "ajax/chapters/"), headers={"X-Requested-With": "XMLHttpRequest"})
@@ -616,6 +738,7 @@ def run(args, f=None):
     try:
         # ---------- 1) catalogo ----------
         catalog = {}   # slug -> entrada
+        genres, rebuild = [], False
         if args.url:
             for u in args.url:
                 u = u if u.endswith("/") else u + "/"
@@ -624,36 +747,54 @@ def run(args, f=None):
             genres = discover_genres(f)
             if not genres:
                 raise BlockedError("Nao consegui obter a lista de generos.")
+            method = args.discovery
             if args.genres:
                 wanted = {g.strip() for g in args.genres.split(",")}
                 genres = [g for g in genres if g["slug"] in wanted]
+                if method != "pages":
+                    log("[i] --genres exige percorrer as listagens: a usar discovery=pages")
+                    method = "pages"
             log(f"{len(genres)} generos: " + ", ".join(g["slug"] for g in genres))
 
-            genre_index = dict(store.genre_index)
-            for g in genres:
-                log(f"[genero] {g['name']} ({g['slug']})")
-                entries, ok = crawl_listing(f, g["url"], deadline, args.max_pages, g["slug"])
-                complete &= ok
-                if ok or entries:
-                    genre_index[g["slug"]] = [e["slug"] for e in entries]
-                for e in entries:
-                    catalog.setdefault(e["slug"], e)
-                g["manga_count"] = len(genre_index.get(g["slug"], []))
-                store.set_genres(genres, genre_index)
-                if deadline.over():
-                    complete = False
-                    break
+            entries = []
+            if method in ("auto", "sitemap"):
+                entries = discover_via_sitemap(f)
+                log(f"[sitemap] {len(entries)} mangas" if entries else "[sitemap] indisponivel")
+            if not entries and method in ("auto", "rest"):
+                entries = discover_via_rest(f)
+                log(f"[rest] {len(entries)} mangas" if entries else "[rest] indisponivel")
+            if entries:
+                catalog = {e["slug"]: e for e in entries}
+                rebuild = True      # os generos de cada manga vem da pagina de detalhe
+            elif method in ("auto", "pages"):
+                log("[pages] a percorrer as listagens (Older Posts)")
+                genre_index = dict(store.genre_index)
+                for g in genres:
+                    log(f"[genero] {g['name']} ({g['slug']})")
+                    entries, ok = crawl_listing(f, g["url"], deadline, args.max_pages, g["slug"])
+                    complete &= ok
+                    if ok or entries:
+                        genre_index[g["slug"]] = [e["slug"] for e in entries]
+                    for e in entries:
+                        catalog.setdefault(e["slug"], e)
+                    g["manga_count"] = len(genre_index.get(g["slug"], []))
+                    store.set_genres(genres, genre_index)
+                    if deadline.over():
+                        complete = False
+                        break
 
-            if not args.no_all_list and not deadline.over():
-                log("[lista completa] /manga/")
-                entries, ok = crawl_listing(f, urljoin(BASE, "manga/"), deadline, args.max_pages, "todos")
-                complete &= ok
-                extra = 0
-                for e in entries:
-                    if e["slug"] not in catalog:
-                        catalog[e["slug"]] = e
-                        extra += 1
-                log(f"  {extra} mangas que nao aparecem em nenhum genero")
+                if not args.no_all_list and not deadline.over():
+                    log("[lista completa] /manga/")
+                    entries, ok = crawl_listing(f, urljoin(BASE, "manga/"), deadline, args.max_pages, "todos")
+                    complete &= ok
+                    extra = 0
+                    for e in entries:
+                        if e["slug"] not in catalog:
+                            catalog[e["slug"]] = e
+                            extra += 1
+                    log(f"  {extra} mangas que nao aparecem em nenhum genero")
+            else:
+                raise BlockedError(f"Descoberta '{method}' sem resultados.")
 
         slugs = list(catalog)
         if args.max_mangas:
@@ -669,8 +810,8 @@ def run(args, f=None):
             entry = catalog[slug]
             try:
                 old = store.get(slug)
-                if needs_detail(old, entry, args.refresh):
-                    m = fetch_manga(f, entry["url"], old)
+                if needs_detail(old, entry, args.refresh, args.recheck_days):
+                    m = fetch_manga(f, entry["url"], old, entry.get("lastmod"))
                     m["adult"] = m["adult"] or entry.get("adult", False)
                     store.put(m)
                     log(f"[{n}/{len(slugs)}] {m['title']} - {m['chapter_count']} capitulos"
@@ -688,6 +829,9 @@ def run(args, f=None):
             except Exception as e:
                 log(f"[!] {slug}: {e}")
     finally:
+        if rebuild:
+            g2, gi = rebuild_genre_index(store, genres)
+            store.set_genres(g2, gi)
         store.flush(final=True)
 
     log("\nConcluido." if complete else "\nParcial: volta a correr para continuar (retoma sozinho).")
@@ -698,6 +842,11 @@ def build_parser():
     ap = argparse.ArgumentParser(description="Gera uma base de dados JSON do Manga Livre.")
     ap.add_argument("--out-dir", default="data", help="pasta de saida (layout dividido, defeito: data)")
     ap.add_argument("--single-file", help="em vez da pasta, grava tudo num unico JSON")
+    ap.add_argument("--discovery", choices=["auto", "sitemap", "rest", "pages"], default="auto",
+                    help="como listar os mangas: sitemap XML, REST API, ou paginas (Older Posts). "
+                         "auto = sitemap > rest > pages")
+    ap.add_argument("--recheck-days", type=int, default=7,
+                    help="refazer a pagina de mangas nao atualizados ha N dias (0 = nunca; defeito 7)")
     ap.add_argument("--genres", help="so estes generos, separados por virgula (ex.: acao,isekai). Omitir = todos")
     ap.add_argument("--url", action="append", help="URL de um manga (repetivel); ignora generos")
     ap.add_argument("--no-all-list", action="store_true", help="nao percorrer /manga/ no fim")
