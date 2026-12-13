@@ -1,0 +1,53 @@
+name: Atualizar base de dados Manga
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '25 3 * * *' # todos os dias às 03:25 UTC
+
+permissions:
+  contents: write
+
+concurrency:
+  group: manga-database-crawler
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Obter repositório
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      - name: Executar crawler completo
+        run: python manga_online.py --base "${{ vars.MANGA_SITE_URL || 'https://mangalivre.to' }}" --out manga_database.json --delay 1.2
+
+      - name: Guardar JSON no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manga_database.json
+          if git diff --cached --quiet; then
+            echo "JSON sem alterações; nenhum commit necessário."
+          else
+            git commit -m "chore: atualizar base de dados manga"
+            git push
+          fi
+
+      - name: Publicar JSON como artefacto
+        uses: actions/upload-artifact@v4
+        with:
+          name: manga-database-json
+          path: manga_database.json
+          if-no-files-found: error
+          retention-days: 30
